@@ -7,7 +7,7 @@ import Link from "next/link";
 
 export default function Hero({ heroImage }: { heroImage: string }) {
   return (
-    <section id="home" className="text-white relative min-h-screen flex items-center pt-40 pb-10">
+    <section id="home" className="text-white relative min-h-screen flex items-center pt-16 lg:pt-40 pb-10">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <Image
