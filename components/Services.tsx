@@ -63,14 +63,14 @@ export default function Services({ oilImage, poultryImage }: SectionProps) {
               viewport={{ once: true }}
               className="group relative overflow-hidden rounded-3xl border border-primary/5 shadow-lg hover:shadow-xl transition-all"
             >
-              <div className="h-80 relative">
+              <div className="h-80 relative z-10">
                 <Image
                   src={service.image}
                   alt={service.title}
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-linear-to-t from-black/80 to-transparent" />
+                <div className="absolute group-hover:scale-110 transition-transform duration-700 inset-0 bg-linear-to-t from-black/80 to-transparent" />
                 <div className="absolute bottom-6 left-6 text-white">
                   <div className="flex items-center gap-3 mb-2">
                     <div className="p-3 bg-accent/20 rounded-full backdrop-blur-md">
@@ -81,16 +81,10 @@ export default function Services({ oilImage, poultryImage }: SectionProps) {
                   <h3 className="text-3xl font-bold">{service.title}</h3>
                 </div>
               </div>
-              <div className="p-8 bg-white">
-                <p className="text-primary/70 leading-relaxed mb-6">
+              <div className="circ p-8 bg-white">
+                <p className=" relative z-20 text-primary leading-relaxed mb-6">
                   {service.description}
                 </p>
-                <div className="flex items-center gap-4 text-primary font-semibold group-hover:text-accent transition-colors">
-                  <span>Explore More</span>
-                  <div className="w-5 h-5 rounded-full border-2 border-current flex items-center justify-center">
-                    <span className="text-xs">→</span>
-                  </div>
-                </div>
               </div>
             </motion.div>
           ))}
@@ -124,7 +118,7 @@ export default function Services({ oilImage, poultryImage }: SectionProps) {
               </p>
             </div>
             <div className="bg-secondary p-8 rounded-3xl border border-primary/10">
-              <span className="text-6xl font-bold block mb-4 text-primary">10+</span>
+              <span className="text-6xl font-bold block mb-4 text-primary">5+</span>
               <p className="text-primary/60 text-sm uppercase font-semibold tracking-widest leading-relaxed">
                 Years of Agricultural experience
               </p>

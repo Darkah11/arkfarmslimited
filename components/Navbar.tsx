@@ -19,16 +19,15 @@ export default function Navbar() {
   const navLinks = [
     { name: "Home", href: "#home" },
     { name: "Services", href: "#services" },
-    { name: "About", href: "#about" },
-    { name: "Contact", href: "#contact" },
+    { name: "About Us", href: "#about-us" },
   ];
 
   return (
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "py-4 glass shadow-sm" : "py-6 bg-transparent"
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-6 ${
+        isMobileMenuOpen ? " glass" : isScrolled ? "py-4 glass shadow-sm" : " bg-transparent"
       }`}
     >
       <div className="container mx-auto px-6 flex justify-between items-center text-primary">
@@ -43,7 +42,7 @@ export default function Navbar() {
             <a
               key={link.name}
               href={link.href}
-              className="text-sm font-medium hover:text-accent transition-colors"
+              className={`text-sm font-medium hover:text-accent transition-colors ${isScrolled ? "text-primary" : "text-white"}`}
             >
               {link.name}
             </a>
@@ -52,7 +51,7 @@ export default function Navbar() {
             href="#contact"
             className="px-5 py-2 bg-primary text-secondary rounded-full text-sm font-semibold hover:bg-primary/90 transition-all"
           >
-            Get Started
+            Contact Us
           </a>
         </div>
 
@@ -72,7 +71,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-secondary border-t border-primary/10 overflow-hidden"
+            className="md:hidden border-t border-primary/10 overflow-hidden"
           >
             <div className="flex flex-col p-6 space-y-4">
               {navLinks.map((link) => (
@@ -85,6 +84,13 @@ export default function Navbar() {
                   {link.name}
                 </a>
               ))}
+               <a
+                  href="#contact"
+                  className="text-lg font-medium text-primary hover:text-accent"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                 Contact Us
+                </a>
             </div>
           </motion.div>
         )}

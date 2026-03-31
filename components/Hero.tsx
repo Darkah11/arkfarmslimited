@@ -3,10 +3,11 @@
 import { motion } from "framer-motion";
 import { ChevronRight } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Hero({ heroImage }: { heroImage: string }) {
   return (
-    <section id="home" className="relative min-h-screen flex items-center pt-20">
+    <section id="home" className="text-white relative min-h-screen flex items-center pt-40 pb-10">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -16,7 +17,7 @@ export default function Hero({ heroImage }: { heroImage: string }) {
           className="object-cover"
           priority
         />
-        <div className="absolute inset-0 bg-linear-to-r from-background/90 via-background/50 to-transparent" />
+        <div className="absolute inset-0 bg-linear-to-r from-dark-bg/90 via-dark-bg/50 to-transparent" />
       </div>
 
       <div className="container mx-auto px-6 relative z-10">
@@ -26,32 +27,26 @@ export default function Hero({ heroImage }: { heroImage: string }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold tracking-wide uppercase mb-6 backdrop-blur-sm border border-primary/20">
+            {/* <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold tracking-wide uppercase mb-6 backdrop-blur-sm border border-primary/20">
               Welcome to Arkfarms
-            </span>
-            <h1 className="text-5xl md:text-7xl font-bold text-primary mb-6 leading-tight">
+            </span> */}
+            <h1 className="text-5xl lg:text-6xl font-bold mb-6 leading-tight">
               Fresh From Farm, <br />
-              <span className="text-accent italic">Delivered With Trust</span>
+              <span className="">Delivered With Trust</span>
             </h1>
-            <p className="text-lg text-primary/80 mb-10 max-w-lg leading-relaxed">
-              We specialize in premium oil production and high-quality poultry. 
+            <p className="text-lg text-gray-200 mb-10 max-w-lg leading-relaxed">
+              We specialize in premium oil production and high-quality poultry.
               Our commitment starts from the scratch, ensuring excellence in every harvest and every bird.
             </p>
 
-            <div className="flex flex-col sm:flex-row items-center gap-4">
-              <a
-                href="#services"
-                className="w-full sm:w-auto px-8 py-4 bg-primary text-secondary rounded-full font-bold flex items-center justify-center gap-2 hover:bg-primary/90 transition-all shadow-lg hover:shadow-primary/20 group"
+            <div>
+              <Link
+                href="#contact"
+                className=" bg-background w-fit px-8 py-4 text-dark-bg rounded-full font-bold flex items-center justify-center gap-2 hover:bg-accent transition-all shadow-lg hover:shadow-primary/20 group"
               >
-                Our Products
+                Contact Us
                 <ChevronRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </a>
-              <a
-                href="#about"
-                className="w-full sm:w-auto px-8 py-4 bg-white/80 text-primary border border-primary/20 rounded-full font-bold flex items-center justify-center hover:bg-white transition-all backdrop-blur-sm shadow-sm"
-              >
-                Learn More
-              </a>
+              </Link>
             </div>
           </motion.div>
         </div>

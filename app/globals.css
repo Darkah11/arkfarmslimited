@@ -1,15 +1,26 @@
 @import "tailwindcss";
 
+html {
+  scroll-behavior: smooth;
+}
+
 :root {
-  --background: #FEF9EF; /* Warm Cream */
-  --foreground: #1A3C1A; /* Deep Forest Green */
-  --primary: #2D5A27;    /* Primary Green */
-  --secondary: #F5F5DC;  /* Beige/Cream */
-  --accent: #B8860B;     /* Dark Goldenrod for subtle accents */
+  --dark-bg: #1A1A1A;
+  --background: #FFFDD1;
+  /* Warm Cream */
+  --foreground: #1A3C1A;
+  /* Deep Forest Green */
+  --primary: #2D5A27;
+  /* Primary Green */
+  --secondary: #F5F5DC;
+  /* Beige/Cream */
+  --accent: #B8860B;
+  /* Dark Goldenrod for subtle accents */
   --card: #FFFFFF;
 }
 
 @theme inline {
+  --color-dark-bg: var(--dark-bg);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-primary: var(--primary);
@@ -22,9 +33,20 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #1A1A1A;
-    --foreground: #FEF9EF;
+    --dark-bg: #1A1A1A;
+    --background: #FFFDD1;
+    /* Warm Cream */
+    --foreground: #1A3C1A;
+    /* Deep Forest Green */
+    --primary: #2D5A27;
+    /* Primary Green */
+    --secondary: #F5F5DC;
+    /* Beige/Cream */
+    --accent: #B8860B;
+    /* Dark Goldenrod for subtle accents */
+    --card: #FFFFFF;
   }
+
 }
 
 body {
@@ -44,4 +66,23 @@ body {
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+.circ {
+  position: relative;
+}
+
+.circ::after {
+  content: "";
+  position: absolute;
+  bottom: -150px;
+  left: -150px;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: var(--background);
 }
