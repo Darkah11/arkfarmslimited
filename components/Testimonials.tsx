@@ -42,7 +42,7 @@ export default function Testimonials() {
         {/* Header section */}
         <div className="flex flex-col md:flex-row justify-between items-start mb-20 gap-8">
           <div className="max-w-2xl">
-            <h2 className="text-5xl font-bold uppercase leading-[1.1] tracking-tight">
+            <h2 className="text-3xl lg:text-5xl font-bold uppercase leading-[1.1] tracking-tight">
               What Clients Are <br /> Saying About Us
             </h2>
           </div>

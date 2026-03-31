@@ -30,11 +30,11 @@ export default function Hero({ heroImage }: { heroImage: string }) {
             {/* <span className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-semibold tracking-wide uppercase mb-6 backdrop-blur-sm border border-primary/20">
               Welcome to Arkfarms
             </span> */}
-            <h1 className="text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+            <h1 className="text-3xl lg:text-6xl font-bold mb-6 leading-tight">
               Fresh From Farm, <br />
               <span className="">Delivered With Trust</span>
             </h1>
-            <p className="text-lg text-gray-200 mb-10 max-w-lg leading-relaxed">
+            <p className=" lg:text-lg text-gray-200 mb-10 max-w-lg leading-relaxed">
               We specialize in premium oil production and high-quality poultry.
               Our commitment starts from the scratch, ensuring excellence in every harvest and every bird.
             </p>

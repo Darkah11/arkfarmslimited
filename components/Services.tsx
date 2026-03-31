@@ -32,7 +32,7 @@ export default function Services({ oilImage, poultryImage }: SectionProps) {
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
           <div className="max-w-2xl">
-            <h2 className="text-4xl md:text-5xl font-bold text-primary mb-6">
+            <h2 className="text-3xl lg:text-4xl md:text-5xl font-bold text-primary mb-6">
               Our Expertise in <br />
               <span className="text-accent italic">Agricultural Solutions</span>
             </h2>
@@ -94,7 +94,7 @@ export default function Services({ oilImage, poultryImage }: SectionProps) {
         <div className="mt-24 grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
           <div className="lg:col-span-1">
             <h3 className="text-3xl font-bold text-primary mb-6">
-              Sustainable Practices for <br /> Stronger Farms
+              Sustainable Practices <br /> for Stronger Farms
             </h3>
             <ul className="space-y-4">
               {[
