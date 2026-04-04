@@ -7,16 +7,26 @@ import { Quote, ChevronLeft, ChevronRight } from "lucide-react";
 const testimonials = [
   {
     id: "01",
+    name: "Mummy Kamara",
+    text: "I purchase red oil and livestock(chicken) and I can say customer service and product is 100%",
+  },
+  {
+    id: "02",
+    name: "Mrs. Chidera",
+    text: "Since I started purchasing from Arkfarm there's been no regret. I'm highly impressed.",
+  },
+  {
+    id: "03",
     name: "Blessing Joseph",
     text: "Finally, I found a supplier of pure, unadulterated palm oil! The oil I get from Arkfarms is thick, clean, and possesses that authentic traditional aroma that brings my soups to life. It does not foam or bleach like other brands, making it perfect for both cooking and long-term storage. ",
   },
   {
-    id: "02",
+    id: "04",
     name: "Samuel Ayodele",
     text: "I have been sourcing chickens for my restaurant from Arkfarms for over a year, and the quality is unmatched. The birds are consistently healthy, well-fed, and plump, which my customers love.",
   },
   {
-    id: "03",
+    id: "05",
     name: "Joy Nnachi",
     text: "Managing a wholesale business requires partners who are organized and consistent. Arkfarms has been outstanding in delivering both our poultry and palm oil orders on time, every time. ",
   },

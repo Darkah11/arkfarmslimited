@@ -11,12 +11,10 @@ export default function Home() {
       
       <Hero heroImage="/assets/hero.png" />
       
-      <div id="about">
-        <Services 
-          oilImage="/assets/oil.png" 
-          poultryImage="/assets/poultry.png" 
-        />
-      </div>
+      <Services 
+        oilImage="/assets/oil.png" 
+        poultryImage="/assets/poultry.png" 
+      />
 
       <Testimonials />
 
